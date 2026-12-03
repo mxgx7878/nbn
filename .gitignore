@@ -1,0 +1,6 @@
+config/mail.php
+storage/logs/*.log
+storage/ratelimit/*.json
+vendor
+config.bat
+node_modules
